@@ -118,7 +118,7 @@
     "source-map-js": "^1.2.2",
     "engine.io": "^6.6.11",
     "socket.io-parser": "^4.2.7",
-    "postcss-selector-parser": "^7.1.6",
+    "postcss-selector-parser": "^7.2.1",
     "moment": "^2.31.0"
   }
 }
